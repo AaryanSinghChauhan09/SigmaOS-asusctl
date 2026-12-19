@@ -1,6 +1,6 @@
 ---
 name: sigmaos-asusctl-maintenance
-description: Maintain SigmaOS-asusctl (system): SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-asusctl (system): SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-asusctl Maintenance & Parity Skill
