@@ -1,6 +1,6 @@
 # SigmaOS-asusctl
 
-- **Description:** SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers.
+- **Description:** Integration for ASUS ROG control: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected

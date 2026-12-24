@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-asusctl
-- **Description:** SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers.
+- **Description:** Integration for ASUS ROG control: package management, config deployment, and CLI helpers.
 - **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

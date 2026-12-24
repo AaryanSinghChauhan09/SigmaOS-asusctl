@@ -1,6 +1,6 @@
 # SigmaOS-asusctl Component Wiki
 
-SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers.
+Integration for ASUS ROG control: package management, config deployment, and CLI helpers.
 
 ## Overview
 

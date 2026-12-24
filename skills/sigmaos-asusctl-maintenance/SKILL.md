@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-asusctl` code, tests, manifests, or d
 |-------|-------|
 | **Name** | `SigmaOS-asusctl` |
 | **Kebab** | `asusctl` |
-| **Description** | SigmaOS integration for ASUS ROG control: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for ASUS ROG control: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
